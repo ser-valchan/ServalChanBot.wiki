@@ -1,3 +1,3 @@
-#雑談Discord用Bot(サーバルちゃんBot)Wikiへようこそ！
+# 雑談Discord用Bot(サーバルちゃんBot)Wikiへようこそ！
 当Wikiに使い方を紹介します。
-##テキスト編集
+## テキスト編集
